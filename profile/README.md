@@ -77,6 +77,6 @@ nix develop .#wasm --command bash -c 'make && make serve'
 ||[Mahjong](https://github.com/haskell-miso/mahjong)||[Rzk](https://github.com/rzk-lang/rzk-game)|[Drag and Drop](https://github.com/haskell-miso/miso-drag-and-drop)|||[XYFlow](https://github.com/haskell-miso/miso-flow)|
 ||[Numeron](https://github.com/kiwamizamurai/miso-numeron)||[Taflhouse](https://github.com/taflhouse/game)|[Geolocation](https://github.com/haskell-miso/miso-geolocation)|||[Cesium](https://github.com/haskell-miso/cesium-hs)|
 ||[Solitaire](https://github.com/haskell-miso/miso-solitaire)||[Context](https://github.com/haskell-miso/context)|[File Reader](https://github.com/haskell-miso/miso-filereader)||||
-||[Chess](https://github.com/haskell-miso/miso-chess)|||[Storage](https://github.com/haskell-miso/miso-storage)||||
+||[Chess](https://github.com/haskell-miso/miso-chess)||[HTC](https://gitlab.haskell.org/Ei30metry/haskell/-/tree/wip/pat-con-check-givens)|[Storage](https://github.com/haskell-miso/miso-storage)||||
 ||[Blockout](https://github.com/jhrcek/miso-blockout)|||[CookieStore](https://github.com/haskell-miso/cookies)||||
 
