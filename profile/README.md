@@ -14,6 +14,7 @@
 [![Discord](https://img.shields.io/badge/chat-Discord-e8890c?style=flat-square&labelColor=16140f&logo=discord&logoColor=white)](https://discord.gg/QVDtfYNSxq)
 [![Matrix](https://img.shields.io/badge/chat-Matrix-e8890c?style=flat-square&labelColor=16140f&logo=matrix&logoColor=white)](https://matrix.to/#/#haskell-miso:matrix.org)
 
+**[miso](https://github.com/dmjio/miso)** &nbsp;·&nbsp;
 **[Website](https://haskell-miso.org)** &nbsp;·&nbsp;
 **[Docs](https://haskell-miso.org/docs/)** &nbsp;·&nbsp;
 **[Examples](https://haskell-miso.org/examples/)** &nbsp;·&nbsp;
@@ -99,62 +100,6 @@ nix develop .#wasm --command bash -c 'make && make serve'
 </picture>
 
 <p align="center">Every tile is a live app. <a href="https://haskell-miso.org/examples/"><b>Play them all →</b></a></p>
-
-## Start here
-
-<table>
-<tr>
-<td width="33%" valign="top">
-<img src="https://raw.githubusercontent.com/haskell-miso/.github/master/profile/assets/icons/miso.svg" width="26" height="26" alt=""><br>
-<a href="https://github.com/dmjio/miso"><b>miso</b></a><br>
-The framework: virtual DOM, components, SSR and hydration, typed HTML, SVG and CSS.
-</td>
-<td width="33%" valign="top">
-<img src="https://raw.githubusercontent.com/haskell-miso/.github/master/profile/assets/icons/web.svg" width="26" height="26" alt=""><br>
-<a href="https://github.com/haskell-miso/haskell-miso.org"><b>haskell-miso.org</b></a><br>
-The website, docs and blog, written in miso.
-</td>
-<td width="33%" valign="top">
-<img src="https://raw.githubusercontent.com/haskell-miso/.github/master/profile/assets/icons/play.svg" width="26" height="26" alt=""><br>
-<a href="https://try.haskell-miso.org"><b>Try miso</b></a><br>
-Try miso in the browser.
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<img src="https://raw.githubusercontent.com/haskell-miso/.github/master/profile/assets/icons/mobile.svg" width="26" height="26" alt=""><br>
-<a href="https://github.com/haskell-miso/miso-lynx"><b>miso-lynx</b></a><br>
-Native iOS, Android and HarmonyOS apps with LynxJS.
-</td>
-<td width="33%" valign="top">
-<img src="https://raw.githubusercontent.com/haskell-miso/.github/master/profile/assets/icons/terminal.svg" width="26" height="26" alt=""><br>
-<a href="https://github.com/haskell-miso/cli"><b>cli</b></a><br>
-The <code>miso</code> command: scaffold, build, serve and hot reload, with MicroHs built in.
-</td>
-<td width="33%" valign="top">
-<img src="https://raw.githubusercontent.com/haskell-miso/.github/master/profile/assets/icons/layers.svg" width="26" height="26" alt=""><br>
-<a href="https://github.com/haskell-miso/miso.ui"><b>miso.ui</b></a><br>
-A component library based on shadcn/ui and Tailwind CSS, built with Basecoat CSS.
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<img src="https://raw.githubusercontent.com/haskell-miso/.github/master/profile/assets/icons/package.svg" width="26" height="26" alt=""><br>
-<a href="https://github.com/haskell-miso/sampler"><b>sampler</b></a><br>
-A sample application for getting started quickly.
-</td>
-<td width="33%" valign="top">
-<img src="https://raw.githubusercontent.com/haskell-miso/.github/master/profile/assets/icons/book.svg" width="26" height="26" alt=""><br>
-<a href="https://haddocks.haskell-miso.org"><b>Haddocks</b></a><br>
-API documentation for miso.
-</td>
-<td width="33%" valign="top">
-<img src="https://raw.githubusercontent.com/haskell-miso/.github/master/profile/assets/icons/sparkle.svg" width="26" height="26" alt=""><br>
-<a href="https://github.com/haskell-miso/awesome-miso"><b>awesome-miso</b></a><br>
-A collection of awesome things in the miso ecosystem.
-</td>
-</tr>
-</table>
 
 ## Index
 
