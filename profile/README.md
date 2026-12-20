@@ -1,68 +1,112 @@
-# 🍜 `miso`
+<div align="center">
 
-The `miso` organization provides a first-class frontend experience (in the spirit of [React](https://react.dev) / [React Native](https://reactnative.dev/) 
-). We do this by combining a "simple Haskell" programming philosophy with industry standard techniques such as [Virtual DOM](https://en.wikipedia.org/wiki/Virtual_DOM), components, event delegation, [SSR](https://developer.mozilla.org/en-US/docs/Glossary/SSR), [TypeScript](https://www.typescriptlang.org/) and extensive browser API integration. We use native libraries like [LynxJS](https://lynxjs.org) to target [iOS](https://www.apple.com/ios), [Android](https://www.android.com/) and [HarmonyOS](https://device.harmonyos.com/en/) devices. We support the [latest web standards](https://webassembly.org/) like [Web Assembly](https://ghc.gitlab.haskell.org/ghc/doc/users_guide/wasm.html) via the [WASM project](https://github.com/haskell-wasm) and JavaScript via the [GHC JS](https://ghc.gitlab.haskell.org/ghc/doc/users_guide/javascript.html#) backend. We also support the [MicroHs](https://github.com/augustss/MicroHs) project via its [emscripten](https://emscripten.org/) backend. `miso` works well w/ [Claude code](https://claude.com/product/claude-code) and other LLMs for application generation (see the [chess](https://github.com/haskell-miso/miso-chess) example).
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haskell-miso/.github/master/profile/assets/hero-dark.svg">
+  <img alt="miso: the React framework for Haskell. A fast, composable Haskell library for building web and native user interfaces, for WebAssembly, JavaScript, iOS, Android and HarmonyOS." src="https://raw.githubusercontent.com/haskell-miso/.github/master/profile/assets/hero-light.svg">
+</picture>
 
-## 🍜 `miso`
+<br>
+<br>
 
-- [miso](https://github.com/dmjio/miso)
-- [Docs](https://haddocks.haskell-miso.org/miso/Miso.html)
+[![GitHub stars](https://img.shields.io/github/stars/dmjio/miso?style=flat-square&labelColor=16140f&color=e8890c&logo=github&label=stars)](https://github.com/dmjio/miso)
+[![Hackage](https://img.shields.io/hackage/v/miso?style=flat-square&labelColor=16140f&color=e8890c&label=hackage&logo=haskell&logoColor=white)](https://hackage.haskell.org/package/miso)
+[![Miso CI](https://img.shields.io/github/actions/workflow/status/dmjio/miso/main.yml?branch=master&style=flat-square&labelColor=16140f&label=CI&logo=githubactions&logoColor=white)](https://github.com/dmjio/miso/actions/workflows/main.yml)
+[![Discord](https://img.shields.io/badge/chat-Discord-e8890c?style=flat-square&labelColor=16140f&logo=discord&logoColor=white)](https://discord.gg/QVDtfYNSxq)
+[![Matrix](https://img.shields.io/badge/chat-Matrix-e8890c?style=flat-square&labelColor=16140f&logo=matrix&logoColor=white)](https://matrix.to/#/#haskell-miso:matrix.org)
 
-## 📱 Native
+**[miso](https://github.com/dmjio/miso)** &nbsp;·&nbsp;
+**[Website](https://haskell-miso.org)** &nbsp;·&nbsp;
+**[Docs](https://haskell-miso.org/docs/)** &nbsp;·&nbsp;
+**[Examples](https://haskell-miso.org/examples/)** &nbsp;·&nbsp;
+**[Try miso](https://try.haskell-miso.org)** &nbsp;·&nbsp;
+**[Haddocks](https://haddocks.haskell-miso.org)** &nbsp;·&nbsp;
+**[Blog](https://haskell-miso.org/blog/)**
 
--  [Gallery](https://github.com/haskell-miso/miso-lynx-gallery), [Misogram](https://github.com/haskell-miso/misogram)
--  [Docs](https://haddocks.haskell-miso.org/miso/Miso-Native.html)
+</div>
 
-## 🥡 Try it
+<br>
 
--  [Try miso](https://try.haskell-miso.org)
+**miso** brings a first-class frontend experience to Haskell, in the spirit of
+[React](https://react.dev) and [React Native](https://reactnative.dev). It pairs
+a *simple Haskell* philosophy with industry-standard techniques: a
+[virtual DOM](https://en.wikipedia.org/wiki/Virtual_DOM), components, event
+delegation, [server-side rendering](https://developer.mozilla.org/en-US/docs/Glossary/SSR),
+a [TypeScript](https://www.typescriptlang.org) runtime and extensive browser API
+integration. Apps compile to [WebAssembly](https://ghc.gitlab.haskell.org/ghc/doc/users_guide/wasm.html)
+with the [GHC WASM backend](https://github.com/haskell-wasm), to JavaScript with
+the [GHC JS backend](https://ghc.gitlab.haskell.org/ghc/doc/users_guide/javascript.html),
+or with [MicroHs](https://github.com/augustss/MicroHs) through
+[emscripten](https://emscripten.org), and run natively on [iOS](https://www.apple.com/ios),
+[Android](https://www.android.com) and [HarmonyOS](https://device.harmonyos.com/en/)
+through [LynxJS](https://lynxjs.org). miso also works well with
+[Claude Code](https://claude.com/product/claude-code) and other LLMs for
+generating applications (see the [chess](https://github.com/haskell-miso/miso-chess) example).
 
-## 🌎 Website 
+## One codebase, every platform
 
-- [haskell-miso.org](https://haskell-miso.org)
+<table>
+<tr>
+<td width="33%" valign="top">
+<img src="https://raw.githubusercontent.com/haskell-miso/.github/master/profile/assets/icons/web.svg" width="30" height="30" alt=""><br>
+<b>Web</b><br>
+Compile to WebAssembly or JavaScript. Virtual DOM, event delegation, hydration and server-side rendering out of the box.<br>
+<sub><a href="https://haskell-miso.org/docs/">Docs</a> · <a href="https://haskell-miso.org/examples/">Examples</a></sub>
+</td>
+<td width="33%" valign="top">
+<img src="https://raw.githubusercontent.com/haskell-miso/.github/master/profile/assets/icons/mobile.svg" width="30" height="30" alt=""><br>
+<b>Mobile</b><br>
+Ship native iOS, Android and HarmonyOS apps via <a href="https://lynxjs.org">LynxJS</a>, from the same components.<br>
+<sub><a href="https://github.com/haskell-miso/miso-lynx">miso-lynx</a> · <a href="https://github.com/haskell-miso/miso-lynx-gallery">Gallery</a> · <a href="https://github.com/haskell-miso/misogram">Misogram</a> · <a href="https://haddocks.haskell-miso.org/miso/Miso-Native.html">Docs</a></sub>
+</td>
+<td width="33%" valign="top">
+<img src="https://raw.githubusercontent.com/haskell-miso/.github/master/profile/assets/icons/desktop.svg" width="30" height="30" alt=""><br>
+<b>Desktop</b> &nbsp;<sub><code>coming soon</code></sub><br>
+<a href="https://lynxjs.org/next/lynxtron/">Lynxtron</a> brings Lynx to the desktop, Electron-style. The same miso components will run there unchanged.
+</td>
+</tr>
+</table>
 
-## 🥢 Quick start
+## Quick start
 
-MicroHs
+**MicroHs**: the miso CLI, one binary with MicroHs inside, no GHC required.
 
 ```bash
-curl -fSsl https://haskell-miso.org/download | sh
+curl -fsSL https://haskell-miso.org/download | sh
+miso new my-app && cd my-app
+miso dev        # build, serve, and rebuild and reload on every change
 ```
 
-GHC
+Browser builds need [emscripten](https://emscripten.org); `miso doctor` checks your setup.
+
+**GHC**: the GHC WebAssembly backend, through [Nix](https://nixos.org).
 
 ```bash
-# Install nix 
+# Install nix
 curl -L https://nixos.org/nix/install | sh
 
 # Enable flakes
 echo 'experimental-features = nix-command flakes' >> ~/.config/nix/nix.conf
 
 # Clone, build and host
-git clone https://github.com/haskell-miso/miso-sampler && cd miso-sampler
+git clone https://github.com/haskell-miso/sampler && cd sampler
 nix develop .#wasm --command bash -c 'make && make serve'
 ```
 
-## 🔋 CLI
+## Built with miso
 
--  [miso](https://gihtub.com/haskell-miso/cli)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haskell-miso/.github/master/profile/assets/gallery-dark.png">
+  <img alt="Nine apps built with miso: a three.js scene of a Tokyo street corner, Mahjong, Texas Hold 'em, Sudoku, Chess, Solitaire, Mario, 2048 and Tetris" src="https://raw.githubusercontent.com/haskell-miso/.github/master/profile/assets/gallery-light.png">
+</picture>
 
-## 🧊 3D
+<p align="center">Every tile is a live app. <a href="https://haskell-miso.org/examples/"><b>Play them all →</b></a></p>
 
-- [three.hs](https://github.com/haskell-miso/three-miso)
+## Index
 
-## :octocat: Community 
+<details>
+<summary><b>Browse all 70 links</b>: learning, games, libraries, apps, APIs, native, UI and third-party</summary>
 
-- [Matrix](https://matrix.to/#/#haskell-miso:matrix.org) 
-- [Discord](https://discord.gg/QVDtfYNSxq)
-
-## ⚙️ Compilers
-  - [MicroHs](https://github.com/augustss/MicroHs)
-  - [Web Assembly](https://github.com/haskell-wasm)
-  - [GHCJS](https://github.com/ghcjs)
-  - [GHC](https://www.github.com/ghc/)
-
-## 🍱 Index
+<br>
 
 | 📚 Learn | 🎮 Games | 📦 Libs / Utils ⚙️ | 💫 Apps | 🔌 APIs | 📱 Native | 💅 UI | ⚡ 3rd-party |
 | ----------- | ------- | -------- | ------- | ------- | ------ | ------ | ------ |
@@ -80,3 +124,27 @@ nix develop .#wasm --command bash -c 'make && make serve'
 ||[Chess](https://github.com/haskell-miso/miso-chess)||[HTC](https://gitlab.haskell.org/Ei30metry/haskell/-/tree/wip/pat-con-check-givens)|[Storage](https://github.com/haskell-miso/miso-storage)||||
 ||[Blockout](https://github.com/jhrcek/miso-blockout)|||[CookieStore](https://github.com/haskell-miso/cookies)||||
 
+</details>
+
+## Compilers
+
+[![MicroHs](https://img.shields.io/badge/MicroHs-16140f?style=flat-square&logo=haskell&logoColor=ffb84a)](https://github.com/augustss/MicroHs)
+[![WebAssembly](https://img.shields.io/badge/WebAssembly-16140f?style=flat-square&logo=webassembly&logoColor=ffb84a)](https://github.com/haskell-wasm)
+[![GHCJS](https://img.shields.io/badge/GHCJS-16140f?style=flat-square&logo=javascript&logoColor=ffb84a)](https://github.com/ghcjs)
+[![GHC](https://img.shields.io/badge/GHC-16140f?style=flat-square&logo=haskell&logoColor=ffb84a)](https://www.github.com/ghc/)
+
+## Community
+
+[![Discord](https://img.shields.io/badge/Discord-16140f?style=flat-square&logo=discord&logoColor=ffb84a)](https://discord.gg/QVDtfYNSxq)
+[![Matrix](https://img.shields.io/badge/Matrix-16140f?style=flat-square&logo=matrix&logoColor=ffb84a)](https://matrix.to/#/#haskell-miso:matrix.org)
+[![X](https://img.shields.io/badge/@haskell__miso-16140f?style=flat-square&logo=x&logoColor=ffb84a)](https://x.com/haskell_miso)
+[![Open Collective](https://img.shields.io/badge/Open%20Collective-16140f?style=flat-square&logo=opencollective&logoColor=ffb84a)](https://opencollective.com/miso)
+[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-16140f?style=flat-square&logo=githubsponsors&logoColor=ffb84a)](https://github.com/sponsors/dmjio)
+
+<br>
+
+<div align="center">
+  <a href="https://haskell-miso.org"><img src="https://raw.githubusercontent.com/haskell-miso/.github/master/profile/assets/icons/miso.svg" width="40" height="40" alt="miso"></a>
+  <br>
+  <sub>A tasty Haskell UI framework 🍜</sub>
+</div>
