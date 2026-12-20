@@ -103,6 +103,11 @@ nix develop .#wasm --command bash -c 'make && make serve'
 
 ## Index
 
+<details>
+<summary><b>Browse all 70 links</b>: learning, games, libraries, apps, APIs, native, UI and third-party</summary>
+
+<br>
+
 | 📚 Learn | 🎮 Games | 📦 Libs / Utils ⚙️ | 💫 Apps | 🔌 APIs | 📱 Native | 💅 UI | ⚡ 3rd-party |
 | ----------- | ------- | -------- | ------- | ------- | ------ | ------ | ------ |
 |[Blog](https://haskell-miso.org/blog)|[2048](https://github.com/haskell-miso/miso-2048)|[miso-from-html](https://github.com/haskell-miso/miso-from-html)|[TodoMVC](https://github.com/haskell-miso/miso-todomvc)|[Audio](https://github.com/haskell-miso/miso-audio)|[miso-lynx](https://github.com/haskell-miso/miso-lynx)|[miso.ui](https://github.com/haskell-miso/miso-ui)|[three.js](https://github.com/three-hs/three-miso-example)|
@@ -118,6 +123,8 @@ nix develop .#wasm --command bash -c 'make && make serve'
 ||[Solitaire](https://github.com/haskell-miso/miso-solitaire)||[Context](https://github.com/haskell-miso/context)|[File Reader](https://github.com/haskell-miso/miso-filereader)||||
 ||[Chess](https://github.com/haskell-miso/miso-chess)||[HTC](https://gitlab.haskell.org/Ei30metry/haskell/-/tree/wip/pat-con-check-givens)|[Storage](https://github.com/haskell-miso/miso-storage)||||
 ||[Blockout](https://github.com/jhrcek/miso-blockout)|||[CookieStore](https://github.com/haskell-miso/cookies)||||
+
+</details>
 
 ## Compilers
 
