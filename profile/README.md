@@ -68,7 +68,7 @@ Ship native iOS, Android and HarmonyOS apps via <a href="https://lynxjs.org">Lyn
 
 ## Quick start
 
-**MicroHs**: the miso CLI, one binary with MicroHs inside, no GHC required.
+**MicroHs**: the miso CLI, one binary with MicroHs inside, no `GHC` or `nix` required.
 
 ```bash
 curl -fsSL https://haskell-miso.org/download | sh
