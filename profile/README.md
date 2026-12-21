@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haskell-miso/.github/master/profile/assets/hero-dark.svg">
-  <a href="https://haskell-miso.org"><img alt="miso: the React framework for Haskell. A fast, composable Haskell library for building web and native user interfaces, for WebAssembly, JavaScript, iOS, Android and HarmonyOS." src="https://raw.githubusercontent.com/haskell-miso/.github/master/profile/assets/hero-light.svg"></a>
+  <a href="https://haskell-miso.org"><img alt="miso: the React framework for Haskell. A fast, composable Haskell library for building web and native user interfaces, for WebAssembly, JavaScript, iOS, Android and HarmonyOS." src="https://raw.githubusercontent.com/haskell-miso/.github/master/profile/assets/hero-dark.svg"></a>
 </picture>
 
 <br>
